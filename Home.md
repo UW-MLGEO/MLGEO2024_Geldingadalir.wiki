@@ -20,7 +20,7 @@ The final project will be a research-style project that will leverage the materi
 
 The deliverables of the final projects are:
 
-* A 5-page report (35% grade) with the 7 items described above. The report must have a section that describes each author's contribution statement following CRediT: https://casrai.org/credit/. A template will be provided in the form of a Word doc and of a Latex file. Place the name of the students responsible for each figure. 569 students are expected to oversee the report in its entirety. 469 students are expected to contribute to at least 1 figure and roughly 2 pages of text in the first iteration of the report.
+* A 5-page report (35% grade) with the 7 items described above. The report must have a section that describes each author's contribution statement following CRediT: https://credit.niso.org/. A template will be provided in the form of a Word doc and of a Latex file. Place the name of the students responsible for each figure. 569 students are expected to oversee the report in its entirety. 469 students are expected to contribute to at least 1 figure and roughly 2 pages of text in the first iteration of the report.
 * A GitHub repository with documentation on the data and codes (30% grade). 569 and 469 students will be expected to commit to the GitHub repository, with the frequency of the commits being counted as assessments.
 * A 15-min presentation (35% grade). 569 students are expected to present ~70% of the presentation, 469 students are expected to present ~30% of the presentation. Every member is expected to present.
 
