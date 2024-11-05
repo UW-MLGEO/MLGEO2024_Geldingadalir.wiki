@@ -1,4 +1,5 @@
-Grading Rubric for Report (100 points, 35% of the final project grade):
+<html><body>
+<!--StartFragment--><p><strong>Rubric for Report (100 points, 35% of the final project grade)</strong></p>
 
 Category | Criteria | Points
 -- | -- | --
@@ -27,3 +28,7 @@ Formatting & Citations | Adherence to format guidelines and proper citation of s
   | Follows formatting requirements (e.g., margins, font, length) |  
   | Correct use of citation style (e.g., APA, MLA, Chicago) |  
   | Correctly state the author’s CredIT (every student enrolled  needs to be associated with a contribution and the CreDIT statement will  assert that) |  
+
+<!--EndFragment-->
+</body>
+</html>
