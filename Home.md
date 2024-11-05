@@ -1,7 +1,8 @@
-Final project
+**Final project**
 
-569: lead a project
-469: assist a 569 project
+**569: lead a project**
+
+**469: assist a 569 project**
 
 The final project will be a research-style project that will leverage the materials covered and apply them to new data in geosciences. The students will be evaluated on the following items:
 
