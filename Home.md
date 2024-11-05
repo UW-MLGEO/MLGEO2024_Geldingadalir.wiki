@@ -24,4 +24,4 @@ The deliverables of the final projects are:
 
 569 project leaders perform all listed tasks. 469 project assistants help project leaders, in particular in tasks 4, 5, 6, 7. The collaboration between project leaders and assistants is similar to what can be expected during an undergraduate research experience. Every group member is expected to speak at the presentation.
 
-The team will provide a brief progress report (½ page PDF to submit on canvas) at the dates listed above, which will help make progress during the quarter.
+The team will provide a brief progress report (½ page PDF to submit on canvas) at the dates TBD, which will help make progress during the quarter.
