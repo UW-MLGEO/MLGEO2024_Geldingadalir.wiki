@@ -9,3 +9,7 @@ except FDSNNoDataException:
 **Our cleaned and AI ready data doesn’t work with the model in the paper**
 
 We aren’t applying STFT. Change the raw data processing to get the array in the correct shape for the model.
+
+**Kernel crashes when using numpy**
+
+https://github.com/microsoft/vscode-jupyter/wiki/Kernel-crashes-when-using-numpy
