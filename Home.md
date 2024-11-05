@@ -1,4 +1,4 @@
-[Final Paper writeup](https://docs.google.com/document/d/1-4rAZJLr8nHTP6fCLh6wv3cMYrcQ1kKbsdbicMr02BA/edit?usp=sharing):
+[Final Paper writeup](https://docs.google.com/document/d/1-4rAZJLr8nHTP6fCLh6wv3cMYrcQ1kKbsdbicMr02BA/edit?usp=sharing)
 
 **Final project**
 
